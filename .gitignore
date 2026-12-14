@@ -1,0 +1,4 @@
+csharp/.vs
+csharp/**/obj
+csharp/**/bin
+

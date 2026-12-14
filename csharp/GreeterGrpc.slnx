@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="GreeterGrcpClient/GreeterGrcpClient.csproj" Id="e32e881f-4dea-4c53-84b2-c7606a95c067" />
+  <Project Path="GreeterGrpcServer/GreeterGrpcServer.csproj" />
+</Solution>
