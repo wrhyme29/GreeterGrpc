@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package common;
+
+message Name {
+  string firstName = 1;
+  string middleName = 2;
+  string lastName = 3;
+}
